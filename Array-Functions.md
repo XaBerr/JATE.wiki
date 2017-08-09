@@ -1,4 +1,4 @@
-# Array functions
+# Array Functions
 
 ## utf8ize
 Convert the contents of your array from the ISO-8859-1 encoding to UTF-8.<br>
