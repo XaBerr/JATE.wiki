@@ -1,4 +1,4 @@
-# Block functions
+# Block Functions
 
 ## jBlock
 Turn on output buffering.<br>
